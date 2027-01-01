@@ -49,12 +49,18 @@ Here is a curated list of popular shopping centers, malls, and supermarkets loca
 
 
 ## 4. K.P. Mall
+* **Type:** Shopping Mall
 * **Rating:** 4.3/5 (30 reviews)
-* **Address:** XQR2+2V7, Chatrapati Shivaji Maharaj Chowk, Nagar Road, Beed, Maharashtra 431122
-* **Opening Hours:** Not listed
+* **Address:** Chatrapati Shivaji Maharaj Chowk, Nagar Road, Datta Nagar, Beed, Maharashtra 431122 (Plus Code: `XQR2+2V7`)
+* **Landmark:** Right at Chatrapati Shivaji Maharaj Chowk on Nagar Road; within ~400 meters of the State Transport (ST) Bus Stand.
+* **Opening Hours:** Not officially listed (typically standard daytime/evening mall hours)
+* **Key Categories & Offerings:**
+  * **General Retail:** Clothing stores, cosmetics, personal care, home decor, and toy shops.
+  * **Food & Dining:** Casual eateries and snack options catering to shoppers and nearby travelers.
 * **Google Maps:** [View Location](https://www.google.com/maps/place//data=!4m2!3m1!1s0x3bc52b0053de7525:0xe9bee9511931b4be)
 
 ---
+
 
 ## 5. Pingle Shopping Mall
 * **Rating:** 3.9/5 (11 reviews)
