@@ -31,128 +31,259 @@ easier.
 
 ## 3. Real Gyms in Beed, Maharashtra
 
-The following are examples of gyms with public online listings in Beed.
-This directory can be used as sample local data for the project; it does
-not mean these gyms use this software.
+This directory contains publicly available information about gyms in Beed.
+Fees and trainer rosters can change, so the details below should be
+confirmed with the gym before visiting or joining. Trainer names are
+included only where they are publicly identified by the gym.
+
+### Quick comparison
+
+| Gym | Phone | Published fee information |
+|---|---|---|
+| Dream Fitness | +91 84848 40938 | ₹499/day; ₹2,999/month; ₹5,999/3 months; ₹7,999/6 months; ₹11,999/year |
+| Sun Fitness Beed | +91 92268 07490 | ₹300/day; ₹2,500/month; ₹6,000/3 months; ₹8,000/6 months; ₹12,000/year |
+| Life Health Club & Lifestyle Gym | +91 94234 69669 | ₹800/month; ₹2,200/3 months; ₹8,000/12 months |
+| CNS Fitness Gents & CNS Ladies | +91 95951 16968* | Fees not publicly confirmed |
+| Muluk Fitness Culture | +91 94050 07775 | Fees not publicly confirmed |
+| Maharaj Fitness | +91 86009 24332 | Fees not publicly confirmed |
+| FM Gym and Fitness | +91 98605 63535 | Fees not publicly confirmed |
+| CurveIt Fitness Studio | +91 77560 13456 | Fees not publicly confirmed |
+| Fit One Gym Beed | +91 98601 92196* | Fees not publicly confirmed |
+| CAF Gym and Fitness Center | +91 90289 40259 | Fees not publicly confirmed |
+
+*Phone numbers may differ across directories; verify them before relying on them.
+Some directory listings show a gym as temporarily closed or do not provide
+current operating status. Call before visiting.
 
 ### 3.1 Dream Fitness
 
--   **Address:** Borade Complex, behind Bus Stand, Beed, Maharashtra
-    431122.
--   **Phone:** +91 84848 40938.
--   **Website:** https://dreamfitnessbeed.in/
--   **Publicly listed services:** Fat-loss and weight-gain programs,
-    personal training, group training, kids training, Zumba, yoga,
-    boxing, diet planning, and body-composition support.
--   **Published membership prices:** ₹2,999/month; ₹5,999/quarter;
-    ₹7,999/6 months; ₹11,999/year. A one-day plan is also listed at
-    ₹499.
--   **Source:** Official website: https://dreamfitnessbeed.in/
+- **Address:** Borade Complex, behind Bus Stand, Beed, Maharashtra 431122.
+- **Phone:** +91 84848 40938.
+- **Website:** https://dreamfitnessbeed.in/
+- **Membership fees published on its website:**
+  - One day: ₹499
+  - One month: ₹2,999
+  - Three months: ₹5,999
+  - Six months: ₹7,999
+  - One year: ₹11,999
+- **Services/facilities:** Fat-loss programmes, weight-gain programmes,
+  personal training, group training, kids training, Zumba, yoga, boxing,
+  AC gym, steam, imported equipment, diet planning and body-composition
+  support.
+- **Publicly named trainers:**
+  - Sushen J Indure — Strength Training; listed as Expert Trainer &
+    Chief Instructor, 7+ years' experience.
+  - Pratiksha Pradhan — Zumba, yoga, strength and conditioning, weight
+    management, hormonal and joint health; listed as Expert Trainer &
+    Chief Instructor, 6+ years' experience.
+  - Parmeshwar Chole — Elite performance and endurance; 8+ years'
+    experience.
+  - Ram Kharade — Strength and transformation; 7+ years' experience.
+  - Abhishek Masal — Strength and peak performance; 6+ years'
+    experience.
+  - Mohsin Shaikh — Discipline and strength training; 12+ years'
+    experience.
+  - Rushikesh Garkal — Physical excellence and fitness; 5+ years'
+    experience.
+  - Manoj Dudhal — Veteran training and fitness; 12+ years' experience.
+- **Source:** Official website, trainer and pricing information:
+  https://dreamfitnessbeed.in/
 
 ### 3.2 Sun Fitness Beed
 
--   **Address:** Mondha Road, opposite Lokasha Office, Beed,
-    Maharashtra.
--   **Phone:** +91 92268 07490.
--   **Other listed phone numbers:** +91 70382 07121; +91 74985 95895.
--   **Website:** https://sunfitnessgym.com/
--   **Publicly listed services/facilities:** Expert trainers, strength
-    and fitness training, personalised workout plans, and recovery
-    facilities including an ice bath.
--   **Membership prices:** Not confirmed in the public information used
-    for this directory.
--   **Source:** Official website: https://sunfitnessgym.com/
+- **Address:** Mondha Road, opposite Lokasha Office, Beed, Maharashtra
+  431122.
+- **Phone:** +91 92268 07490.
+- **Other contact numbers listed:** +91 70382 07121; +91 74985 95895.
+- **Website:** https://sunfitnessgym.com/
+- **Membership fees published on its website:**
+  - One day: ₹300
+  - One month: ₹2,500 (website also displays ₹3,000 as the crossed-out
+    price)
+  - Three months: ₹6,000
+  - Six months: ₹8,000
+  - One year: ₹12,000
+- **Services/facilities:** Strength training, personalised workout
+  plans, personal training, small-group training, diet plans, locker
+  and parking facilities, and group sessions such as yoga, boxing and
+  Zumba. The website also advertises an ice-bath recovery session.
+- **Publicly named trainers:**
+  - Akshay Kadam — Elite performance and endurance; Expert Trainer &
+    Chief Instructor; 8+ years' experience.
+  - Suraj Yede — Zumba, yoga, strength and conditioning, weight
+    management, hormonal and joint health; Expert Trainer & Chief
+    Instructor; 6+ years' experience.
+  - Omkar Mahadik — Strength training; Expert Trainer & Chief
+    Instructor; 7+ years' experience.
+- **Management contacts/names published:** Prashant Jadhav — General
+  Manager / Operations Coordinator (8+ years' experience); Omkar Dhas
+  — Club Manager / Guest Relations Director (8+ years' experience).
+  These are management roles, not necessarily personal trainers.
+- **Source:** Official website, plans and team:
+  https://sunfitnessgym.com/
 
 ### 3.3 Life Health Club & Lifestyle Gym
 
--   **Male branch address:** New Bhaji Mandi, near Mahatma Phule
-    Shopping Centre, Beed, Maharashtra 431122.
--   **Female branch address:** Subhash Road, opposite Sagar Sweet Home,
-    Beed, Maharashtra 431122.
--   **Phone:** +91 94234 69669.
--   **Website:** https://lifestylegymbeed.in/
--   **Email:** LifestyleGymBeed@gmail.com.
--   **Publicly listed specialisations:** Fitness physique, bodybuilding,
-    weightlifting, powerlifting, and arm sports.
--   **Published membership prices:** ₹800/month; ₹2,200/3 months;
-    ₹8,000/12 months (as displayed on the website; confirm current
-    offers).
--   **Source:** Official website: https://lifestylegymbeed.in/
+- **Male branch address:** New Bhaji Mandi, near Mahatma Phule Shopping
+  Centre, Beed, Maharashtra 431122.
+- **Female branch address:** Subhash Road, opposite Sagar Sweet Home,
+  Beed, Maharashtra 431122.
+- **Phone:** +91 94234 69669.
+- **Website:** https://lifestylegymbeed.in/
+- **Email:** LifestyleGymBeed@gmail.com.
+- **Membership fees published on its website:**
+  - One month: ₹800
+  - Three months: ₹2,200
+  - Twelve months: ₹8,000
+- **Services/specialisations:** Bodybuilding, fitness physique,
+  weightlifting, powerlifting, arm sports, CrossFit programmes,
+  personalised training, fat-loss programmes, group workouts,
+  nutrition and diet guidance, cardio, aerobics, Zumba, yoga/power yoga,
+  and locker facilities.
+- **Publicly identified fitness leader:** Dr. Syed Arshiyanullah
+  Misbahullah — Founder/Executive Founder Director; the website
+  describes him as a fitness model, national judge and international
+  coach in bodybuilding and physique sports. The public website also
+  states that the organisation has certified trainers, including
+  female trainers, but does not provide a complete current trainer
+  roster in the information reviewed.
+- **Source:** Official website and pricing:
+  https://lifestylegymbeed.in/
+  https://lifestylegymbeed.in/pricing/
 
 ### 3.4 CNS Fitness Gents & CNS Ladies
 
--   **Address:** Badjate Plaza, Jalna Road, Beed, Maharashtra 431122.
--   **Publicly listed phone:** +91 76858 51010 (directory listing;
-    verify before calling).
--   **Public listing:** Gym/fitness centre with gents and ladies
-    references.
--   **Membership prices:** Not confirmed.
--   **Source:**
-    https://www.bharatibiz.com/en/cns-fitness-gents-cns-ladies-076858-51010
+- **Address:** Badjate Plaza, Jalna Road, Beed, Maharashtra 431122.
+- **Phone:** +91 95951 16968 (current business listing; another older
+  directory listing shows a different number, so verify by calling).
+- **Services:** Listed as a gym with gents and ladies fitness facilities.
+  Detailed class types and facilities were not confirmed in the sources
+  reviewed.
+- **Membership fees:** Not publicly confirmed.
+- **Trainer details:** Individual trainer names and qualifications were
+  not publicly confirmed.
+- **Source:** Public business listing; verify contact and current
+  operating status before visiting.
 
 ### 3.5 Muluk Fitness Culture
 
--   **Address:** 2nd Floor, Driving School Street, above Rajlaxmi
-    Medical, Vidya Nagar, Beed, Maharashtra 431122.
--   **Phone:** +91 94050 07775.
--   **Public listing:** Gym and fitness centre.
--   **Membership prices and detailed class schedule:** Not confirmed.
--   **Source:** Public business listing:
-    https://clicka2z.in/Companies/119
+- **Address:** 2nd Floor, Driving School Street, above Rajlaxmi Medical,
+  Vidya Nagar, Beed, Maharashtra 431122.
+- **Phone:** +91 94050 07775.
+- **Services:** Listed as a gym/fitness and wellness centre. Public
+  listings and reviews refer to general fitness training, equipment and
+  coaching; a detailed official service list was not found.
+- **Membership fees:** Not publicly confirmed.
+- **Trainer details:** Trainer names, certifications and experience were
+  not publicly confirmed.
+- **Source:** Public business listing.
 
 ### 3.6 Maharaj Fitness
 
--   **Address:** 2nd Floor, Kalyananand Classes Building, Bhagya Nagar
-    Road, Beed, Maharashtra 431122.
--   **Phone:** +91 86009 24332.
--   **Website:** https://maharajfitness.com/
--   **Email:** maharajfitnessowner@gmail.com.
--   **Publicly listed activities:** General fitness, strength training,
-    cardio, yoga, aerobics, and group fitness activities.
--   **Membership prices:** Not confirmed.
--   **Source:** Official website: https://maharajfitness.com/
+- **Address:** 2nd Floor, Kalyananand Classes Building, Bhagya Nagar
+  Road, Beed, Maharashtra 431122.
+- **Phone:** +91 86009 24332.
+- **Website:** https://maharajfitness.com/
+- **Email:** maharajfitnessowner@gmail.com.
+- **Services/activities listed:** General fitness, strength training,
+  cardio, yoga, aerobics, dance/group fitness and customised exercise
+  plans.
+- **Membership fees:** Not publicly confirmed.
+- **Trainer details:** The website describes customised exercise plans
+  and coached fitness activities, but individual trainer names and
+  qualifications were not confirmed.
+- **Source:** Official website:
+  https://maharajfitness.com/
+  https://maharajfitness.com/faq/
 
 ### 3.7 FM Gym and Fitness
 
--   **Address:** Tuljai Nagar Road, opposite Police Petrol Pump, Beed,
-    Maharashtra 431122.
--   **Phone:** +91 98605 63535.
--   **Public listing:** Fitness centre/gym.
--   **Published directory hours:** Monday to Saturday, 5:00 AM--10:00
-    PM; Sunday listed as closed. Confirm directly.
--   **Membership prices:** Not confirmed.
--   **Source:**
-    https://www.bharatibiz.com/en/fm-gym-and-fitness-098605-63535
+- **Address:** Tuljai Nagar Road, opposite Police Petrol Pump, Beed,
+  Maharashtra 431122.
+- **Phone:** +91 98605 63535.
+- **Services:** Publicly listed as a gym/fitness centre. A detailed
+  service list and trainer roster were not confirmed.
+- **Membership fees:** Not publicly confirmed.
+- **Published directory hours:** Monday to Saturday, 5:00 AM–10:00 PM;
+  Sunday listed as closed. Confirm directly.
+- **Trainer details:** Individual trainer names and qualifications were
+  not publicly confirmed.
+- **Source:** Public directory:
+  https://www.bharatibiz.com/en/fm-gym-and-fitness-098605-63535
 
 ### 3.8 CurveIt Fitness Studio
 
--   **Address:** Sneh Nagar, Beed, Maharashtra 431122.
--   **Phone:** +91 77560 13456.
--   **Public listing:** Gym/fitness studio.
--   **Published directory hours:** Monday to Saturday, 5:30--9:00 AM and
-    5:00--9:00 PM. Confirm directly.
--   **Membership prices:** Not confirmed.
--   **Source:** Public business listing.
+- **Address:** Sneh Nagar, Beed, Maharashtra 431122.
+- **Phone:** +91 77560 13456.
+- **Services:** Listed as a gym/fitness studio. Public reviews refer to
+  strength/bodybuilding-oriented workouts and trainer guidance, but a
+  complete official service list was not found.
+- **Membership fees:** Not publicly confirmed.
+- **Published directory hours:** Monday to Saturday, 5:30–9:00 AM and
+  5:00–9:00 PM. Confirm directly.
+- **Trainer details:** Individual trainer names and qualifications were
+  not publicly confirmed.
+- **Source:** Public business listing.
 
 ### 3.9 Fit One Gym Beed
 
--   **Address:** Bashir Ganj Road, Beed, Maharashtra 431122.
--   **Phone:** +91 98601 92196.
--   **Email:** fitonebeed@gmail.com.
--   **Public listing:** Gym/fitness centre.
--   **Membership prices:** Not confirmed.
--   **Source:** https://clicka2z.in/Companies/119
+- **Address:** Bashir Ganj Road, Beed, Maharashtra 431122.
+- **Phone:** +91 98601 92196 (directory listing; verify before calling).
+- **Email:** fitonebeed@gmail.com (public directory listing; verify).
+- **Services:** Listed as a gym/fitness centre. Public reviews mention
+  general workouts, essential gym equipment and supportive trainer/
+  owner guidance.
+- **Membership fees:** Not publicly confirmed.
+- **Trainer details:** Individual trainer names and qualifications were
+  not publicly confirmed.
+- **Source:** Public business listing. Some listings may show a
+  temporarily closed status; call before visiting.
 
 ### 3.10 CAF Gym and Fitness Center
 
--   **Address:** Mohammed Ali Road, Shahinshah Nagar, Beed, Maharashtra
-    431122.
--   **Phone:** +91 90289 40259.
--   **Public listing:** Gym/fitness centre.
--   **Published directory hours:** Monday to Saturday, 5:00 AM--11:00
-    PM. Confirm directly.
--   **Membership prices:** Not confirmed.
--   **Source:** Public business listing.
+- **Address:** Mohammed Ali Road, Shahinshah Nagar, Beed, Maharashtra
+  431122.
+- **Phone:** +91 90289 40259.
+- **Services:** Listed as a local gym/fitness centre for general
+  workouts and strength training. Detailed programmes were not
+  confirmed.
+- **Membership fees:** Not publicly confirmed.
+- **Published directory hours:** Monday to Saturday, 5:00 AM–11:00 PM.
+  Confirm directly.
+- **Trainer details:** Individual trainer names and qualifications were
+  not publicly confirmed.
+- **Source:** Public business listing.
+
+### 3.11 Additional Beed gym listings
+
+The following additional businesses also appear in public local
+listings. Their prices and trainer details were not sufficiently
+confirmed, so they can be added to the system as leads and verified
+before being treated as active gym records.
+
+| Gym name | Publicly listed phone | Address / area | Publicly described focus |
+|---|---|---|---|
+| Indian Health Club Beed | +91 91308 54141 | Samrat Chowk, Shahunagar, Beed 431122 | General gym workouts |
+| Galaxy Gym | +91 98228 71734 | Shree Swami Samarth area, Bid Rural, Beed 431122 | General fitness and strength workouts |
+| D-cent Fitness Center | +91 95272 26969 | Subhash Road, Beed 431122 | General gym workouts |
+| Muscle Fitness | +91 90221 17794 | Saad Complex, Driving School Street, Aqsa Colony, Beed 431122 | General workouts / muscle gain |
+| Yashraj Health Club | +91 80877 63313 | Shop 1, Chhatrapati Shivaji Maharaj Chowk, near Yashraj Hotel, Datta Nagar, Beed 431122 | General strength and fitness |
+| RGF Rabee's Ground Fighters | +91 96075 45531 | 2nd Floor, JMB Tower, Karanja Road, opposite Madina Jewellers, Beed 431122 | MMA, boxing, kickboxing and fitness |
+| Body Transformation Zone | +91 92842 72785 | Umakiran Complex, Pangari Road, Kranti Nagar, Beed 431122 | Guided fitness/body-transformation support |
+| Raj Fitness Centre & Martial Art Academy | +91 77689 77671 | Bamb Circle, Bhaya Nagar, Nagar Naka, Beed 431122 | Fitness and martial-arts training |
+
+### Data verification note for the project
+
+- Keep fees as editable records with `last_verified_date` and
+  `verified_by` fields.
+- Store trainer name, role, expertise, experience, qualifications and
+  contact details only after confirmation from the gym.
+- Use `Not publicly confirmed` rather than inventing a price, trainer
+  name, qualification or service.
+- Before a real deployment, contact each gym and ask permission before
+  publishing its details in a public-facing directory.
+- A business listing does not prove that the gym is currently open or
+  that every advertised class is running.
 
 ## 4. Main Users
 
