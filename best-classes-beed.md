@@ -221,3 +221,13 @@ For Police Bharti, along with the written-exam class, be sure to check the groun
 - Parth Computers AI & Machine Learning course: https://www.parthcomputers.com/courses/ai-machine-learning
 - Concept Science Academy listing: https://www.justdial.com/Beed/Concept-Science-Academy-Near-Old-Rto-Office-Aqsa-Colony/9999P2442-2442-171026140636-K6J8_BZDET
 - New Unique Career Academy listing: https://www.justdial.com/Beed/New-Unique-Career-Academy-Near-Satyam-Water-Supply-Opp-Beed-Ho/9999P2442-2442-140506233549-G1B7_BZDET
+
+
+Beed has many good coaching classes for NEET, JEE, MHT-CET, MPSC and computer courses.
+Vidyamandir Career Institute and Biyani Digital Smart Coaching are good options for NEET and JEE.
+Om Coaching Classes and Aakash Centre Beed are also popular among students.
+Parth Computers is a good option for Python, AI, Data Analysis and MS-CIT courses.
+Vidyaprabodhini Competitive Exam Centre is useful for MPSC preparation.
+Rahnuma Coaching is a good option for Spoken English in Beed.
+Most classes are located on Canal Road, D.P. Road, Adarsh Nagar and Shivaji Chowk.
+Students should take a demo class and check fees, batch size and teachers before admission.
